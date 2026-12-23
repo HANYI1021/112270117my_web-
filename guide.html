@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Money 我的生活記帳本－使用說明">
+  <title>使用說明｜My Money 我的生活記帳本</title>
+  <style>
+    :root { --navy:#23466f; --blue:#3976b9; --blue-light:#eaf3fc; --ink:#26384d; --muted:#718096; --line:#e2eaf3; --shadow:0 12px 32px rgba(40,75,112,.08); }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; color:var(--ink); background:linear-gradient(180deg,#edf5fd 0,#f7faff 360px,#f7f9fc 100%); font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif; }
+    .page { width:min(1000px,calc(100% - 36px)); margin:0 auto; padding:34px 0 48px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px; }
+    .brand { display:flex; align-items:center; gap:13px; }
+    .brand-mark { display:grid; place-items:center; width:48px; height:48px; color:white; background:linear-gradient(145deg,#4d8ccc,#285b91); border-radius:15px; font-size:23px; }
+    .brand h1 { margin:0; color:var(--navy); font-size:23px; }
+    .brand p { margin:3px 0 0; color:var(--muted); font-size:12px; letter-spacing:1.2px; }
+    .site-nav { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 28px; padding:14px; background:rgba(255,255,255,.88); border:1px solid var(--line); border-radius:16px; }
+    .site-nav a { display:inline-block; padding:9px 15px; color:var(--navy); background:var(--blue-light); border-radius:999px; text-decoration:none; font-size:14px; font-weight:600; transition:.2s; }
+    .site-nav a:hover,.site-nav a[aria-current="page"] { color:white; background:var(--blue); }
+    .intro { margin:0 0 22px; }
+    .intro h2 { margin:0 0 8px; color:var(--navy); font-size:clamp(24px,4vw,32px); }
+    .intro p { margin:0; color:var(--muted); line-height:1.8; }
+    .content { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .card { padding:22px; background:white; border:1px solid rgba(220,232,245,.95); border-radius:18px; box-shadow:var(--shadow); }
+    .card h2 { margin:0 0 10px; color:var(--navy); font-size:18px; }
+    .card p { margin:0; color:#52657c; line-height:1.9; }
+    .back { display:inline-block; margin-top:24px; padding:11px 17px; color:white; background:var(--blue); border-radius:999px; text-decoration:none; font-weight:600; }
+    footer { margin-top:32px; color:#91a0b1; text-align:center; font-size:12px; line-height:1.8; }
+    @media(max-width:650px) { .content { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark" aria-hidden="true">＄</div><div><h1>My Money</h1><p>我的生活記帳本</p></div></div>
+    </header>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="index.html">首頁｜生活記帳本</a>
+      <a href="guide.html" aria-current="page">使用說明</a>
+      <a href="tips.html">記帳小技巧</a>
+      <a href="categories.html">收支分類介紹</a>
+      <a href="about.html">關於本站</a>
+    </nav>
+    <section class="intro"><h2>使用說明</h2><p>第一次使用 My Money？跟著以下步驟，就能開始記錄每日收支。</p></section>
+    <section class="content"><article class="card"><h2>01｜新增收支紀錄</h2><p>在首頁的「新增一筆紀錄」區塊，先選擇收入或支出，再填寫日期、分類、項目名稱與金額，最後按下「新增紀錄」。</p></article>
+<article class="card"><h2>02｜管理帳戶與細項</h2><p>可依照自己的習慣新增現金、電子支付、銀行帳戶或信用卡，也能新增常用的自訂支出細項。</p></article>
+<article class="card"><h2>03｜查看收支明細</h2><p>在「收支明細」區塊，可以依照收入／支出及分類篩選紀錄，方便查找過去的收支。</p></article>
+<article class="card"><h2>04｜查看餐飲日記</h2><p>新增餐飲類別的支出後，首頁的「派大星的每日餐飲日記」會自動整理當日餐飲紀錄。</p></article>
+<article class="card"><h2>提醒｜資料保存</h2><p>自訂細項、帳戶與記帳資料會依首頁程式設定保存在目前瀏覽器中。若更換瀏覽器或裝置，資料不一定會同步。</p></article></section>
+    <a class="back" href="index.html">← 回到記帳本首頁</a>
+    <footer>My Money · 我的生活記帳本<br>簡單記錄每一天，讓收支一目了然。</footer>
+  </main>
+</body>
+</html>

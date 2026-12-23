@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Money 我的生活記帳本－收支分類介紹">
+  <title>收支分類介紹｜My Money 我的生活記帳本</title>
+  <style>
+    :root { --navy:#23466f; --blue:#3976b9; --blue-light:#eaf3fc; --ink:#26384d; --muted:#718096; --line:#e2eaf3; --shadow:0 12px 32px rgba(40,75,112,.08); }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; color:var(--ink); background:linear-gradient(180deg,#edf5fd 0,#f7faff 360px,#f7f9fc 100%); font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif; }
+    .page { width:min(1000px,calc(100% - 36px)); margin:0 auto; padding:34px 0 48px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:24px; }
+    .brand { display:flex; align-items:center; gap:13px; }
+    .brand-mark { display:grid; place-items:center; width:48px; height:48px; color:white; background:linear-gradient(145deg,#4d8ccc,#285b91); border-radius:15px; font-size:23px; }
+    .brand h1 { margin:0; color:var(--navy); font-size:23px; }
+    .brand p { margin:3px 0 0; color:var(--muted); font-size:12px; letter-spacing:1.2px; }
+    .site-nav { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 28px; padding:14px; background:rgba(255,255,255,.88); border:1px solid var(--line); border-radius:16px; }
+    .site-nav a { display:inline-block; padding:9px 15px; color:var(--navy); background:var(--blue-light); border-radius:999px; text-decoration:none; font-size:14px; font-weight:600; transition:.2s; }
+    .site-nav a:hover,.site-nav a[aria-current="page"] { color:white; background:var(--blue); }
+    .intro { margin:0 0 22px; }
+    .intro h2 { margin:0 0 8px; color:var(--navy); font-size:clamp(24px,4vw,32px); }
+    .intro p { margin:0; color:var(--muted); line-height:1.8; }
+    .content { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .card { padding:22px; background:white; border:1px solid rgba(220,232,245,.95); border-radius:18px; box-shadow:var(--shadow); }
+    .card h2 { margin:0 0 10px; color:var(--navy); font-size:18px; }
+    .card p { margin:0; color:#52657c; line-height:1.9; }
+    .back { display:inline-block; margin-top:24px; padding:11px 17px; color:white; background:var(--blue); border-radius:999px; text-decoration:none; font-weight:600; }
+    footer { margin-top:32px; color:#91a0b1; text-align:center; font-size:12px; line-height:1.8; }
+    @media(max-width:650px) { .content { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark" aria-hidden="true">＄</div><div><h1>My Money</h1><p>我的生活記帳本</p></div></div>
+    </header>
+    <nav class="site-nav" aria-label="網站導覽">
+      <a href="index.html">首頁｜生活記帳本</a>
+      <a href="guide.html">使用說明</a>
+      <a href="tips.html">記帳小技巧</a>
+      <a href="categories.html" aria-current="page">收支分類介紹</a>
+      <a href="about.html">關於本站</a>
+    </nav>
+    <section class="intro"><h2>收支分類介紹</h2><p>使用一致的分類整理每筆收支，能更容易了解金錢流向。</p></section>
+    <section class="content"><article class="card"><h2>餐飲</h2><p>三餐、飲料、點心、外送及聚餐等飲食相關支出。</p></article>
+<article class="card"><h2>交通</h2><p>大眾運輸、計程車、加油、停車及其他交通費用。</p></article>
+<article class="card"><h2>購物</h2><p>衣服、日用品、生活用品及個人購物。</p></article>
+<article class="card"><h2>生活</h2><p>房租、水電、電話費及日常生活所需費用。</p></article>
+<article class="card"><h2>娛樂與周邊</h2><p>電影、遊戲、休閒活動，以及興趣或收藏相關花費。</p></article>
+<article class="card"><h2>健康、學習與金融</h2><p>醫療保健、課程書籍、手續費或其他金融相關支出。</p></article>
+<article class="card"><h2>收入分類</h2><p>薪資、獎金及其他收入，可依實際情況選擇合適項目。</p></article>
+<article class="card"><h2>其他</h2><p>暫時無法歸入上述分類的收支，可先放在其他，之後再檢視是否需要建立自訂細項。</p></article></section>
+    <a class="back" href="index.html">← 回到記帳本首頁</a>
+    <footer>My Money · 我的生活記帳本<br>簡單記錄每一天，讓收支一目了然。</footer>
+  </main>
+</body>
+</html>
